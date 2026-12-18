@@ -47,8 +47,8 @@ Streamlit-Conversational-Agent
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Streamlit-Conversational-Agent.git
-   cd Streamlit-Conversational-Agent
+   git clone https://github.com/aljebraschool/Conversational-AI-Agent-with-Multi-Tool-Search.git
+   cd Conversational-AI-Agent-with-Multi-Tool-Search.git
    ```
 
 2. **Create and activate a virtual environment:**
